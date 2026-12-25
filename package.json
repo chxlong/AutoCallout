@@ -1,0 +1,26 @@
+{
+  "name": "autocallout",
+  "version": "0.1.0",
+  "description": "Place non-overlapping labels and leader lines around projected 2D or 3D shapes.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
+  "sideEffects": false,
+  "files": ["src", "examples", "scripts", "docs/board.svg", "README.zh-CN.md"],
+  "keywords": ["callouts", "labels", "layout", "annotation", "geometry"],
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "example": "node examples/basic.js",
+    "demo": "node scripts/serve-demo.js",
+    "preview": "node scripts/preview.js"
+  }
+}
